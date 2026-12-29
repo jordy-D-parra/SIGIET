@@ -126,7 +126,7 @@ Proyecto sociotecnológico desarrollado en el marco del Programa Nacional de For
 - ✅ Módulos de inventario, préstamos, soporte técnico, RBAC y auditoría operativos
 - ✅ Ingesta IMAP y generación automática de actas funcionando
 ---
-##Decisiones Clave de Diseño
+## Decisiones Clave de Diseño
 
 El sistema fue diseñado priorizando la trazabilidad, la seguridad institucional y la operatividad real en un entorno con recursos limitados. Estas son las decisiones técnicas más relevantes:
 
