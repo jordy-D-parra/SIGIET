@@ -133,7 +133,7 @@ Proyecto sociotecnológico desarrollado en el marco del Programa Nacional de For
 
 - **Autor:** Jordanys Parra
 - **GitHub:** [github.com/jordy-D-parra](https://github.com/jordy-D-parra)
-- **LinkedIn:** [linkedin.com/in/alejandro-parra-tigrera-1510bb44a](www.linkedin.com/in/jordanys-parra-tigrera-1510bb44a)
+- **LinkedIn:** [linkedin.com/in/jordanys-parra-tigrera-1510bb44a](linkedin.com/in/jordanys-parra-tigrera-1510bb44a)
 - **Demo:** [sigiet.alwaysdata.net](https://sigiet.alwaysdata.net)
 
 Desarrollado por Jordanys Parra · [GitHub](https://github.com/jordy-D-parra)
