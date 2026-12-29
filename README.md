@@ -115,7 +115,7 @@ La aplicación quedará disponible en `http://localhost:8000`.
 
 Proyecto sociotecnológico desarrollado en el marco del Programa Nacional de Formación (PNF) en Ingeniería en Informática de la UPTYAB (Universidad Politécnica Territorial de Yaracuy "Arístides Bastidas"), implementado en producción para la Gobernación del Estado Yaracuy.
 
-- **Equipo de desarrollo:** 5 integrantes.
+- **Equipo de desarrollo:** 5 integrantes (2 desarrolladores, 2 en modelado y diseño y 1 redactando documentacion).
 - **Mi rol principal:** Arquitectura backend en Laravel, diseño y normalización del modelo de datos en PostgreSQL, implementación de RBAC y auditoría, ingesta IMAP, motor de reportes/actas y despliegue en producción.
 
 ---
@@ -125,7 +125,20 @@ Proyecto sociotecnológico desarrollado en el marco del Programa Nacional de For
 - ✅ Desplegado en producción en AlwaysData
 - ✅ Módulos de inventario, préstamos, soporte técnico, RBAC y auditoría operativos
 - ✅ Ingesta IMAP y generación automática de actas funcionando
-- 🔄 Mejoras pendientes: optimización de consultas, tests automatizados, mejoras de UI
+---
+##Decisiones Clave de Diseño
+
+El sistema fue diseñado priorizando la trazabilidad, la seguridad institucional y la operatividad real en un entorno con recursos limitados. Estas son las decisiones técnicas más relevantes:
+
+   - Modelo de datos normalizado en PostgreSQL (34 tablas) con integridad referencial: Se eligió PostgreSQL sobre MySQL por su soporte robusto para transacciones complejas, restricciones CHECK y tipos de datos estrictos. Esto garantiza que un movimiento de inventario o un cambio de estado en un préstamo no deje registros huérfanos ni inconsistentes, algo crítico para una institución pública auditable.
+
+   - Control de Acceso Basado en Roles (RBAC) y auditoría desde el núcleo: En lugar de manejar permisos en la capa de presentación, el control de acceso está integrado en las políticas del backend (Policy/Gates) y respaldado por un registro inmutable (audit-log) de operaciones críticas. Esto responde a la necesidad institucional de saber quién hizo qué y cuándo.
+
+   - Ingesta de tickets vía IMAP en lugar de formularios web pesados: Los reportes de incidencias suelen llegar por correo institucional. En lugar de obligar a los usuarios a llenar un formulario, el sistema lee el buzón vía IMAP y convierte los correos en tickets automáticamente. Esto reduce la fricción operativa y acelera los tiempos de respuesta.
+
+   - Generación asíncrona de actas y reportes: La creación de PDFs y hojas de Excel se delega a tareas programadas y colas de trabajo, evitando bloquear la interfaz de usuario durante la generación de documentos extensos o el envío de correos SMTP.
+
+   - Despliegue optimizado para hosting compartido: Aunque el sistema está diseñado para escalar, se desplegó en AlwaysData (entorno Linux gestionado) priorizando la sostenibilidad operativa y el bajo costo, usando el planificador nativo (schedule:work) para las tareas periódicas sin necesidad de infraestructura dedicada.
 
 ---
 
