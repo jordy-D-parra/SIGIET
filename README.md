@@ -50,7 +50,6 @@ Reemplaza el seguimiento manual y disperso por un flujo auditado con control de 
 
 La interfaz emplea una paleta institucional en tonos azul marino y azul real (`#1e3c72`, `#2a5298` y degradados translúcidos sobre `rgba(25, 42, 86, 0.85)` / `rgba(35, 58, 118, 0.75)`) combinada con superficies blancas (`#ffffff`) para mantener alto contraste y legibilidad en formularios, alertas y vistas operativas.
 
-> Las capturas se encuentran en `docs/screenshots/`. Si aún no las has subido, agrega `dashboard.png` e `inventario.png` en esa carpeta para que se muestren aquí.
 
 | Panel Principal | Gestión de Inventario y Soporte |
 | :---: | :---: |
