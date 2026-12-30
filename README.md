@@ -146,7 +146,7 @@ El sistema fue diseñado priorizando la trazabilidad, la seguridad institucional
 
 - **Autor:** Jordanys Parra
 - **GitHub:** [github.com/jordy-D-parra](https://github.com/jordy-D-parra)
-- **LinkedIn:** [https://www.linkedin.com/in/jordanys-parra-tigrera/](https://www.linkedin.com/in/jordanys-parra-tigrera/)
+- **LinkedIn:** [![LinkedIn](https://img.shields.io/badge/Conectar_en_LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/jordanys-parra-tigrera/)
 - **Demo:** [sigiet.alwaysdata.net](https://sigiet.alwaysdata.net)
 
 Desarrollado por Jordanys Parra · [GitHub](https://github.com/jordy-D-parra)
